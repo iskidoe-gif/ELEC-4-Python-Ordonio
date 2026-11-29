@@ -3,10 +3,10 @@
 # P2: Custom Module: student_utils
 # Nov. 19, 2026
 
-from student_utils import calculate_average
-from student_utils import get_highest_grade
-from student_utils import get_lowest_grade
-from student_utils import check_status
+from set1.p2.student_utils import calculate_average
+from set1.p2.student_utils import get_highest_grade
+from set1.p2.student_utils import get_lowest_grade
+from set1.p2.student_utils import check_status
 import random
 
 # Accept and validate student grades
