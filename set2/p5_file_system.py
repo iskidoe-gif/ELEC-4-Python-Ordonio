@@ -114,13 +114,17 @@ def update_student():
             return
 
     print("\nStudent record not found.")
-    
+
+# Main menu
+
 # Main menu
 while True:
     print("\n===== STUDENT INFORMATION SYSTEM =====")
     print("1. Add Student")
     print("2. Display All Students")
-    print("3. Exit")
+    print("3. Search Student by ID")
+    print("4. Update Student Information")
+    print("5. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -129,6 +133,10 @@ while True:
     elif choice == "2":
         display_students()
     elif choice == "3":
+        search_student()
+    elif choice == "4":
+        update_student()
+    elif choice == "5":
         print("Program closed.")
         break
     else:
