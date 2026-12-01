@@ -68,6 +68,53 @@ def display_students():
         print("Course/Section:", student["course"])
         print("General Average:", student["average"])
 
+# Search student by ID
+def search_student():
+    print("\n--- SEARCH STUDENT ---")
+
+    student_id = input("Enter Student ID to search: ")
+
+    for student in students:
+        if student["id"] == student_id:
+            print("\nStudent Found!")
+            print("----------------------------")
+            print("Student ID:", student["id"])
+            print("Full Name:", student["name"])
+            print("Course/Section:", student["course"])
+            print("General Average:", student["average"])
+            return
+
+    print("\nStudent record not found.")
+
+# Update student information
+def update_student():
+    print("\n--- UPDATE STUDENT ---")
+
+    student_id = input("Enter Student ID to update: ")
+
+    for student in students:
+        if student["id"] == student_id:
+
+            print("\nStudent Found!")
+            print("Current Name:", student["name"])
+            print("Current Course:", student["course"])
+            print("Current Average:", student["average"])
+
+            print("\nEnter New Information:")
+
+            student["name"] = input("Enter New Full Name: ")
+            student["course"] = input("Enter New Course/Section: ")
+            student["average"] = float(
+                input("Enter New General Average: ")
+            )
+
+            save_records()
+
+            print("\nStudent information updated successfully!")
+            return
+
+    print("\nStudent record not found.")
+    
 # Main menu
 while True:
     print("\n===== STUDENT INFORMATION SYSTEM =====")
