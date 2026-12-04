@@ -56,3 +56,28 @@ class Student:
         print(f"Name: {self.name}")
         print(f"Age: {self.age}")
         print(f"Grade: {self.get_grade()}")
+
+
+# Section Class
+class Section:
+    def __init__(self, section_name, subject):
+        self.section_name = section_name
+        self.subject = subject
+        self.students = []
+
+    # Add a student to the section
+    def add_student(self, student):
+        self.students.append(student)
+
+    # Display all students in the section
+    def display_students(self):
+        print("\n===== SECTION INFORMATION =====")
+        print(f"Section: {self.section_name}")
+        print(f"Subject: {self.subject.subject_name}")
+        print(f"Subject Code: {self.subject.subject_code}")
+
+        print("\n===== STUDENT LIST =====")
+
+        for student in self.students:
+            print("-------------------------")
+            student.display_info()
