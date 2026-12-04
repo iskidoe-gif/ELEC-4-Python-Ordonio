@@ -81,3 +81,34 @@ class Section:
         for student in self.students:
             print("-------------------------")
             student.display_info()
+
+# Create Subject Object
+subject1 = Subject("IT101", "Introduction to Programming")
+
+# Create Section Object
+section1 = Section("BSIT-4A", subject1)
+
+# Create Three Student Objects
+student1 = Student("2023-001", "Juan Dela Cruz", 21, 95)
+student2 = Student("2023-002", "Maria Santos", 20, 90)
+student3 = Student("2023-003", "Pedro Reyes", 21, 88)
+
+# Add students to the section
+section1.add_student(student1)
+section1.add_student(student2)
+section1.add_student(student3)
+
+
+# Update Student Information
+print("===== UPDATING STUDENT INFORMATION =====")
+student2.update_info(name="Maria Clara Santos", age=21)
+student2.set_grade(93)
+
+print("Student information updated successfully!")
+
+# Test invalid grade
+print("\n===== TESTING GRADE VALIDATION =====")
+student1.set_grade(105)
+
+# Display all students
+section1.display_students()
