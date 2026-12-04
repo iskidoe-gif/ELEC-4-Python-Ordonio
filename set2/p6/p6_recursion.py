@@ -37,3 +37,26 @@ def sum_of_numbers(n):
 
 # sum_of_numbers_result = sum_of_numbers(9)
 # print(sum_of_numbers_result)
+
+
+# Base case: If the list is empty, return False.
+# Recursive case: If the first item matches the target, return True;
+# otherwise, recursively search the remaining items.
+def search(items, target):
+    if not items:
+        return False
+    if items[0] == target:
+        return True
+    return search(items[1:], target)
+
+# search_result = search([1, 2, 3, 4, 5], 6)
+# print(search_result)
+
+def display_fibonacci(n,current=0):
+    if current >= n:
+        return
+    print(fibonacci(current), end=" ")
+    display_fibonacci(n, current + 1)
+
+
+# print(display_fibonacci(10))
