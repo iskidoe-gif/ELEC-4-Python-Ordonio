@@ -1,0 +1,5 @@
+BSIT-1357|Jonathan L. Ordonio|BSHM-A|89.0
+BSIT-2468|Jeo Lee|BSIT-B|93.0
+Gehlee Ong|Gehlee Ong|BSIT-B|97.0
+BSIT-1579|Fanny Levi|BSIT-C|75.0
+Ling Cardo|Ling Cardo|BSIT-D|79.0
