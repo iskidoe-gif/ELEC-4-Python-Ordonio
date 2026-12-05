@@ -5,178 +5,142 @@
 **Course Code:** ELEC 4  
 **Course Title:** Python Programming
 
-## Set 1 Activities 
+## Requirements
 
- 
-| Activity | Description | Folder | 
+- Python 3
+- Run commands from the repository root unless a command says otherwise
 
-| --- | --- | --- | 
+```powershell
+python --version
+```
 
-| P1 | Student Grade Calculator | [View Activity](set1/p1/) | 
+## Set 1 Activities
 
-| P2 | Custom Module: student_utils | [View Activity](set1/p2/) | 
+| Activity | Description | Source |
+| --- | --- | --- |
+| P1 | Student Grade Calculator | [set1/p1](./set1/p1/) |
+| P2 | Custom Module: `student_utils` | [set1/p2](./set1/p2/) |
+| P3 | Student Record Manager | [set1/p3](./set1/p3/) |
+| P4 | Safe Menu Program | [set1/p4](./set1/p4/) |
 
-| P3 | Student Record Manager | [View Activity](set1/p3/) | 
+### P1 - Student Grade Calculator
 
-| P4 | Safe Menu Program | [View Activity](set1/p4/) | 
+A menu-driven program that validates student grades, calculates the average, and identifies the highest and lowest grades.
 
- 
+**How to run**
 
-### P1 - Student Grade Calculator 
+```powershell
+python set1/p1/p1_grade_calculator.py
+```
 
- 
+**Sample screenshot**
 
-A menu-driven Python program that accepts and validates 
+![P1 Program Output](./screenshots/p1_grade_calculator.png)
 
-student grades, calculates the average, identifies the 
+### P2 - Custom Module: `student_utils`
 
-highest and lowest grades, and determines the pass or 
+A modular grade calculator that imports reusable functions from `student_utils.py`.
 
-fail status. 
+**How to run**
 
- 
+```powershell
+python set1/p2/main.py
+```
 
-**How to run:** 
+**Sample screenshot**
 
- 
+![P2 Program Output](./screenshots/p2_student_module.png)
 
-python set1/p1/p1_grade_calculator.py 
+### P3 - Student Record Manager
 
- 
+A menu-driven list-and-set program for adding, removing, searching, and displaying student records.
 
-**Sample Screenshot** 
+**How to run**
 
- 
+```powershell
+python set1/p3/p3_record_manager.py
+```
 
-![P1 Program Output](./screenshots/p1_grade_calculator.png) 
+**Sample screenshot**
 
- 
+![P3 Program Output](./screenshots/p3_record_manager.png)
 
- 
+### P4 - Safe Menu Program
 
-### P2 - Custom Module: student_utils 
+A menu-driven exception-handling program for division and file reading.
 
- 
+**How to run**
 
-A modular Python program that uses reusable functions 
+```powershell
+python set1/p4/p4_exceptions.py
+```
 
-to calculate the average, highest and lowest grades, 
+**Sample screenshot**
 
-and determine the pass or fail status. It demonstrates 
+![P4 Program Output](./screenshots/p4_exceptions.png)
 
-two import styles and uses the datetime module to 
+## Set 2 Activities
 
-display the report generation date and time. 
+| Activity | Description | Source |
+| --- | --- | --- |
+| P5 | Student Information File System | [set2/p5](./set2/p5/) |
+| P6 | Recursion Toolkit | [set2/p6](./set2/p6/) |
+| P7 | Student Management System with Classes | [set2/p7](./set2/p7/) |
+| P8 | Inheritance and Polymorphism | [set2/p8](./set2/p8/) |
 
- 
+### P5 - Student Information File System
 
-**Source Files:** 
+A file-based student record system that supports adding, displaying, searching, and updating records stored in `students.txt`.
 
- 
+**How to run**
 
-- student_utils.py - Contains reusable grade calculation functions. 
+```powershell
+cd set2/p5
+python p5_file_system.py
+```
 
-- p2_main.py - Handles user input and displays the grade report. 
+**Sample screenshot**
 
- 
+![P5 Program Output](./set2/p5/Student_record_saved.png)
 
-**How to run:** 
+### P6 - Recursion Toolkit
 
- 
+A menu-driven recursion program for factorial, Fibonacci, sum of numbers, and recursive list search.
 
-python set1/p2/p2_main.py 
+**How to run**
 
- 
+```powershell
+python set2/p6/p6_recursion.py
+```
 
-**Sample Screenshot** 
+**Sample screenshot**
 
- 
+![P6 Factorial Output](./set2/p6/Factorial%20Sample%20Output.png)
 
-![P2 Program Output](./screenshots/p2_student_module.png) 
+### P7 - Student Management System with Classes
 
- 
+An object-oriented program that demonstrates classes, private attributes, getters, setters, validation, and object composition.
 
+**How to run**
 
-### P3 - Student Record Manager 
+```powershell
+python set2/p7/p7_classes.py
+```
 
- 
+**Sample screenshot**
 
-A menu-driven Python program that manages student 
+![P7 Program Output](./set2/p7/Program%20sample%20output.png)
 
-names using lists and sets. It allows users to add, 
+### P8 - Inheritance and Polymorphism
 
-remove, search, and display student records while 
+A demonstration of inheritance, method overriding, `super()`, and polymorphism using `Person`, `Student`, and `Teacher` classes.
 
-preventing duplicate entries. 
+**How to run**
 
- 
+```powershell
+python set2/p8/p8_inheritance.py
+```
 
-**Features:** 
+**Sample screenshot**
 
- 
-
-- Add and remove student records. 
-
-- Case-insensitive duplicate prevention. 
-
-- Partial-name searching. 
-
-- Alphabetical display with numbering and total count. 
-
- 
-
-***How to run:** 
-
- 
-
-python set1/p3/p3_record_manager.py 
-
- 
-***Sample Screenshot**
-
-![P1 Program Output](./screenshots/p3_record_manager.png)
- 
-
-### P4 - Safe Menu Program 
-
- 
-
-A menu-driven Python program that demonstrates 
-
-exception handling through division and file reading 
-
-operations. It handles invalid inputs and common 
-
-errors without interrupting the program. 
-
- 
-
-**Features:** 
-
- 
-
-- Division of two user-entered numbers. 
-
-- Invalid numeric input handling (ValueError). 
-
-- Division by zero handling (ZeroDivisionError). 
-
-- File reading and missing file handling (FileNotFoundError). 
-
-- Invalid menu selection handling. 
-
-- Demonstrates try, except, else, and finally. 
-
- 
-
-**How to run:** 
-
- 
-
-python set1/p4/p4_exceptions.py 
-
- 
-
-***Sample Screenshot**
-
-![P1 Program Output](./screenshots/p4_exceptions.png)
+![P8 Program Output](./set2/p8/Program%20Output.png)
